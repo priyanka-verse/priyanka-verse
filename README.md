@@ -1,61 +1,34 @@
-# Hey there! I'm Priyankaa 👋
+# Priyankaa Jagadeeswaran
 
-### Welcome to my little corner of GitHub — `priyankaverse` 💙
+**Python Developer · Data Analytics · Software Development**
 
-I'm passionate about technology, programming, data analytics, and building meaningful projects.
-
----
-
-### 🌷 About Me
-
-- 💻 Interested in Python Development and Data Analytics.
-- 📊 Exploring data visualization and analytical solutions.
-- 🌱 Currently learning Flask and strengthening my development skills.
-- 🛠️ Building projects and experimenting with new technologies.
-- ✨ Always curious, always learning.
+I build practical applications, explore data, and develop solutions through programming.
 
 ---
 
-### 💻 Tech Stack
+### PROFILE
 
-**Programming Languages**
-- Python
-- Java
-- SQL
+Focused on Python development, data analysis and software engineering. Interested in building useful applications and working with data to uncover meaningful insights.
 
-**Data Analytics**
-- Pandas
-- Matplotlib
-- Seaborn
+### TECHNOLOGIES
 
-**Web Development**
-- HTML
-- CSS
-- JavaScript
-- Flask
+| Area | Tools |
+|---|---|
+| Languages | Python, Java, SQL |
+| Data Analysis | Pandas, NumPy, Matplotlib, Seaborn |
+| Development | HTML, CSS, JavaScript, Flask |
+| Database | MySQL |
 
-**Database**
-- MySQL
+### SELECTED PROJECT
 
----
+**Campus360**
 
-### 🚀 Featured Project
+Student Academic and Campus Analytics Management System.
 
-**Campus360 – Student Academic and Campus Analytics Management System**
+A student-focused application for academic data analysis and campus management.
 
-A student-focused project exploring academic data analysis and campus management.
+*Currently in development.*
 
-*Status: In development.*
+### CONNECT
 
----
-
-### 🌐 Let's Connect
-
-- LinkedIn: [Priyankaa Jagadeeswaran](https://www.linkedin.com/in/priyankaa-jagadeeswaran)
-- GitHub: [@priyankaverse](https://github.com/priyankaverse)
-
----
-
-<p align="center">
-  <i>"Learning, building, and growing — one project at a time."</i> 💙
-</p>
+[LinkedIn](https://www.linkedin.com/in/priyankaa-jagadeeswaran) · [GitHub](https://github.com/priyankaverse)
