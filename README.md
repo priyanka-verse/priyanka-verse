@@ -23,4 +23,4 @@ Interested in Python development, data analytics and software engineering. I enj
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/priyankaa-jagadeeswaran) · [GitHub](https://github.com/priyankaverse)
+[LinkedIn](https://www.linkedin.com/in/priyankaa-jagadeeswaran) · [GitHub](https://github.com/priyanka-verse)
