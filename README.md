@@ -4,33 +4,35 @@
 
 **Python Developer · Data Analytics · Software Development**
 
-I build practical applications, explore data, and develop solutions through programming.
+I develop practical applications, work with data, and turn ideas into functional solutions.
 
 ---
 
-### ABOUT
+### About
 
-Focused on Python development, data analysis and software engineering. Interested in building useful applications and working with data to uncover meaningful insights.
+Interested in Python development, data analytics and software engineering. I enjoy exploring technologies and building practical solutions through code.
 
-### TECHNOLOGIES
+### Technical Skills
 
-| Area | Tools |
+### TECHNICAL SKILLS
+
+| Area | Technologies |
 |---|---|
-| Languages | Python, Java, SQL |
-| Data Analysis | Pandas, NumPy, Matplotlib, Seaborn |
-| Development | HTML, CSS, JavaScript, Flask |
+| Programming | Python, Java, SQL |
+| Data Analytics | Pandas, NumPy, Matplotlib, Seaborn |
+| Web Development | HTML, CSS, JavaScript, Flask |
 | Database | MySQL |
 
-### SELECTED PROJECT
+### SELECTED PROJECTS
 
 **Campus360**
 
-Student Academic and Campus Analytics Management System.
+*Student Academic and Campus Analytics Management System*
 
-A student-focused application for academic data analysis and campus management.
+A web-based project focused on student academic data analysis and campus management.
 
-*Currently in development.*
+`In Development`
 
-### CONNECT
+### Connect
 
 [LinkedIn](https://www.linkedin.com/in/priyankaa-jagadeeswaran) · [GitHub](https://github.com/priyankaverse)
