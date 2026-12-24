@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img src="profile-header.png" width="100%" alt="Priyankaa Jagadeeswaran">
 </p>
 
@@ -14,24 +14,12 @@ Interested in Python development, data analytics and software engineering. I enj
 
 ### Technical Skills
 
-### TECHNICAL SKILLS
-
 | Area | Technologies |
 |---|---|
 | Programming | Python, Java, SQL |
 | Data Analytics | Pandas, NumPy, Matplotlib, Seaborn |
 | Web Development | HTML, CSS, JavaScript, Flask |
 | Database | MySQL |
-
-### SELECTED PROJECTS
-
-**Campus360**
-
-*Student Academic and Campus Analytics Management System*
-
-A web-based project focused on student academic data analysis and campus management.
-
-`In Development`
 
 ### Connect
 
