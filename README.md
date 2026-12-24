@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="profile-header.png" width="100%" alt="Priyankaa">
-</p>
 # Priyankaa Jagadeeswaran
 
 **Python Developer · Data Analytics · Software Development**
