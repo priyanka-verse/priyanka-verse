@@ -8,7 +8,7 @@ I build practical applications, explore data, and develop solutions through prog
 
 ---
 
-### PROFILE
+### ABOUT
 
 Focused on Python development, data analysis and software engineering. Interested in building useful applications and working with data to uncover meaningful insights.
 
